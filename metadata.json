@@ -1,0 +1,5 @@
+{
+  "name": "VeriMail - Official Sender Verification System App",
+  "description": "A secure cryptographic verification system that allows organizations to certify their official communications, protecting users from phishing and impersonation through a visible 'Verified Sender' badge.",
+  "requestFramePermissions": []
+}
